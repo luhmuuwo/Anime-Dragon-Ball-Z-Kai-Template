@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}About - My Django Site{% endblock %}
+
+{% block content %}
+<div class="text-center">
+    <h1>About Us</h1>
+    <p class="lead">Hi! My name is Bruno and i am an Anime blogger.</p>
+</div>
+
+<div class="row mt-4">
+    <div class="col-md-6">
+        <h3>My Mission</h3>
+        <p>My mission is to udate y'all ont the best anime and heroic moments. All the stuff in the blog is demon tier.</p>
+    </div>
+    <div class="col-md-6">
+        <h3>My Vision</h3>
+        <p>I want to empower manga creators to continue making creative works.</p>
+    </div>
+</div>
+
+<div class="mt-4 text-center">
+    <a href="{% url 'home' %}" class="btn btn-secondary">Back to Home</a>
+</div>
+{% endblock %}

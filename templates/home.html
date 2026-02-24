@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Home - My Django Site{% endblock %}
+
+{% block content %}
+<div class="text-center">
+    <h1 class="display-4">Welcome to Bruno's anime and manga Django Site</h1>
+    <p class="lead">In this Django and Jinja templating homepage we'll talk about Dragon Ball Z Kai!</p>
+    <a href="{% url 'about' %}" class="btn btn-primary mt-3">Learn More About Us</a>
+</div>
+
+<div class="row mt-5">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Bulma</h5>
+                <p class="card-text">She's the brains in Dragon Ball Z Kai.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Goku</h5>
+                <p class="card-text">He's the strong hold in Dragon Ball Z Kai.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Gohan</h5>
+                <p class="card-text">He's Goku and Chichi's son. He is badass as well.</p>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
